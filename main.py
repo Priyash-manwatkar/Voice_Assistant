@@ -74,6 +74,6 @@ if __name__ == "__main__":
 
         except sr.RequestError as e:
             print(f"Google Speech Recognition error: {e}")
-
+            print("hello")
         except Exception as e:
             print(f"Error: {e}")
