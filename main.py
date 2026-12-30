@@ -71,6 +71,7 @@ if __name__ == "__main__":
 
         except sr.UnknownValueError:
             print("Could not understand your audio.")
+            print("hello")
 
         except sr.RequestError as e:
             print(f"Google Speech Recognition error: {e}")
